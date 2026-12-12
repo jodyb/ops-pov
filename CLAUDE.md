@@ -13,12 +13,16 @@ React (Vite + TypeScript) front end, Python FastAPI back end (uv), Supabase
 
 ## AI-Native SDLC
 
-Each stage commits an artifact to `docs/sdlc/`, and the next stage reads it:
+Each piece of work has one numbered folder under `docs/sdlc/`, named
+`NNN-short-name` (e.g. `docs/sdlc/001-status-email-drafts/`). Each stage commits
+an artifact to that folder, and the next stage reads it:
 
 1. `intent.md` - problem, users, outcomes, success criteria
 2. `spec.md` - behaviour and acceptance criteria, in numbered sections
 3. `plan.md` - implementation steps mapped to spec sections
-4. `review-policy.md` - what a PR must satisfy before merge
+
+`docs/sdlc/review-policy.md` is shared: it sets what every PR must satisfy
+before merge.
 
 Rules:
 - Read the prior stage's artifact before starting a stage. Read `spec.md` and
@@ -38,8 +42,8 @@ Rules:
   (e.g. `feat/shipment-tracking`).
 - Small conventional commits: `feat:`, `fix:`, `docs:`, `chore:`, `test:`,
   `refactor:`.
-- Every PR description names the spec section it implements (e.g.
-  `Implements spec.md §3.2`) and meets `review-policy.md`.
+- Implementation PRs cite the spec section they implement; artifact PRs cite the
+  artifact they build on (e.g., spec.md cites intent.md).
 
 ## Conventions
 
