@@ -1,7 +1,7 @@
 # Intent: AI-drafted replies to shipment status emails
 
 Client: Prairie Freight Co · Sponsor: Dana Kowalski (Director of Operations)
-Source: [discovery/2026-12-10-kickoff-dana.md](../discovery/2026-12-10-kickoff-dana.md)
+Source: [discovery/2026-12-10-kickoff-dana.md](../../discovery/2026-12-10-kickoff-dana.md)
 Status: draft, pending client confirmation of the items in Open questions
 
 ## 1. Problem
